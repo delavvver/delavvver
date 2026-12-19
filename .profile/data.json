@@ -1,13 +1,25 @@
 {
- "key": "e099a489",
+ "key": "b7e407a1",
  "stars": 2,
- "contributions": 22,
- "repos": 2,
+ "contributions": 25,
+ "repos": 3,
  "followers": 0,
  "languages": [
   [
    "Python",
-   13337
+   74948
+  ],
+  [
+   "JavaScript",
+   74329
+  ],
+  [
+   "HTML",
+   37442
+  ],
+  [
+   "CSS",
+   30872
   ]
  ],
  "days": [
@@ -117,14 +129,14 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 3,
     "day": 19,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 2
  },
  "pins": [],
@@ -136,6 +148,15 @@
    "fork": false,
    "stars": 2,
    "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "polytech-labs-eye",
+   "url": "https://github.com/delavvver/polytech-labs-eye",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
    "topics": []
   },
   {
